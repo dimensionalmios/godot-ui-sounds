@@ -1,0 +1,15 @@
+UI Sounds Lite: the 13 sound files of this folder
+Copyright (c) 2026 Dimension Almios
+
+You may use these sounds, free of charge, in an unlimited number of your own projects,
+personal and commercial (games, apps, videos, streams), and modify, cut, layer, pitch and
+remix them as you like.
+
+You may NOT resell or redistribute them on their own or as part of an asset pack, sound
+library or collection of assets, whether free or paid, modified or not. Keeping them in the
+public repository of a game or an app that uses them is fine.
+
+Credit is welcome but not required.
+
+THE SOUNDS ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND. IN NO EVENT SHALL THE AUTHOR
+BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM THEIR USE.

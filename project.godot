@@ -1,0 +1,16 @@
+; Engine configuration file.
+config_version=5
+
+[application]
+config/name="Almios UI Sounds Lite"
+run/main_scene="res://demo/menu.tscn"
+
+[autoload]
+UISounds="*res://addons/almios_ui_sounds/ui_sounds.gd"
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
