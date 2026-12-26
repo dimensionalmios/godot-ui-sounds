@@ -14,7 +14,7 @@ Made by Dimension Almios. The script is under the MIT licence.
 - **Toggles and sliders**: CheckBox, CheckButton and any button in toggle mode play
   `toggle_on` and `toggle_off`; sliders tick as they move.
 - **Quiet when your code sets a value**: an options menu that loads its saved settings
-  makes no sound, and neither does `grab_focus()` when a menu opens.
+  makes no sound, and neither does `grab_focus()`, except right after a key or pad press.
 - **Works while the game is paused**, so a pause menu sounds like the others.
 
 ## Install
@@ -39,9 +39,8 @@ UISounds.enabled = false                      # everything off
 ## The sounds
 `click`, `hover`, `confirm`, `cancel`, `error`, `notify`, `open`, `close`, `back`,
 `purchase`, `toggle_on`, `toggle_off`, `slider`: 13 WAV files (44.1 kHz, 16 bit, mono) in
-`addons/almios_ui_sounds/sounds/soft/`, 4.6 seconds in all. Every file is set to the same
-loudness, measured on its loudest 50 ms; hover and slider are quieter than the others on
-purpose.
+`addons/almios_ui_sounds/sounds/soft/`, 4.6 seconds in all. Levels are balanced by role:
+clicks, back and toggles a little softer, hover and slider much quieter.
 
 To use your own sounds, put them in a folder next to `soft/` with the same file names
 (`click_1.wav`, `hover_1.wav` and so on) and set `UISounds.family` to the name of that
