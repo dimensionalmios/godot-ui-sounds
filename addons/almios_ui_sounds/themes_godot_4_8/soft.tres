@@ -1,0 +1,81 @@
+[gd_resource type="Theme" load_steps=15 format=3]
+
+[ext_resource type="AudioStream" path="res://addons/almios_ui_sounds/sounds/soft/back_1.wav" id="1_back_1"]
+[ext_resource type="AudioStream" path="res://addons/almios_ui_sounds/sounds/soft/cancel_1.wav" id="2_cancel_1"]
+[ext_resource type="AudioStream" path="res://addons/almios_ui_sounds/sounds/soft/click_1.wav" id="3_click_1"]
+[ext_resource type="AudioStream" path="res://addons/almios_ui_sounds/sounds/soft/close_1.wav" id="4_close_1"]
+[ext_resource type="AudioStream" path="res://addons/almios_ui_sounds/sounds/soft/confirm_1.wav" id="5_confirm_1"]
+[ext_resource type="AudioStream" path="res://addons/almios_ui_sounds/sounds/soft/error_1.wav" id="6_error_1"]
+[ext_resource type="AudioStream" path="res://addons/almios_ui_sounds/sounds/soft/hover_1.wav" id="7_hover_1"]
+[ext_resource type="AudioStream" path="res://addons/almios_ui_sounds/sounds/soft/notify_1.wav" id="8_notify_1"]
+[ext_resource type="AudioStream" path="res://addons/almios_ui_sounds/sounds/soft/open_1.wav" id="9_open_1"]
+[ext_resource type="AudioStream" path="res://addons/almios_ui_sounds/sounds/soft/purchase_1.wav" id="10_purchase_1"]
+[ext_resource type="AudioStream" path="res://addons/almios_ui_sounds/sounds/soft/slider_1.wav" id="11_slider_1"]
+[ext_resource type="AudioStream" path="res://addons/almios_ui_sounds/sounds/soft/toggle_off_1.wav" id="12_toggle_off_1"]
+[ext_resource type="AudioStream" path="res://addons/almios_ui_sounds/sounds/soft/toggle_on_1.wav" id="13_toggle_on_1"]
+
+[sub_resource type="AudioStreamWAV" id="Silence"]
+
+[resource]
+BackButton/base_type = &"Button"
+BackButton/sounds/pressed_sound = ExtResource("1_back_1")
+BaseButton/sounds/focus_sound = ExtResource("7_hover_1")
+BaseButton/sounds/hover_sound = ExtResource("7_hover_1")
+BaseButton/sounds/pressed_disabled_sound = ExtResource("6_error_1")
+BaseButton/sounds/pressed_sound = ExtResource("3_click_1")
+CancelButton/base_type = &"Button"
+CancelButton/sounds/pressed_sound = ExtResource("2_cancel_1")
+CheckBox/sounds/pressed_sound = ExtResource("13_toggle_on_1")
+CheckButton/sounds/pressed_sound = ExtResource("13_toggle_on_1")
+CloseButton/base_type = &"Button"
+CloseButton/sounds/pressed_sound = ExtResource("4_close_1")
+ColorPickerButton/sounds/pressed_sound = ExtResource("9_open_1")
+ConfirmButton/base_type = &"Button"
+ConfirmButton/sounds/pressed_sound = ExtResource("5_confirm_1")
+Control/sounds/focus = ExtResource("7_hover_1")
+FoldableContainer/sounds/expanded_sound = ExtResource("9_open_1")
+FoldableContainer/sounds/focus_sound = ExtResource("7_hover_1")
+FoldableContainer/sounds/folded_sound = ExtResource("4_close_1")
+ItemList/sounds/focus_sound = ExtResource("7_hover_1")
+ItemList/sounds/item_hovered_sound = ExtResource("7_hover_1")
+ItemList/sounds/item_selected_disabled_sound = ExtResource("6_error_1")
+ItemList/sounds/item_selected_sound = ExtResource("3_click_1")
+LineEdit/sounds/caret_moved_sound = ExtResource("11_slider_1")
+LineEdit/sounds/focus_sound = ExtResource("7_hover_1")
+LineEdit/sounds/text_change_rejected_sound = ExtResource("6_error_1")
+LineEdit/sounds/text_changed_sound = ExtResource("11_slider_1")
+LineEdit/sounds/text_submitted_sound = ExtResource("5_confirm_1")
+MenuButton/sounds/pressed_sound = ExtResource("9_open_1")
+NotifyButton/base_type = &"Button"
+NotifyButton/sounds/pressed_sound = ExtResource("8_notify_1")
+OptionButton/sounds/pressed_sound = ExtResource("9_open_1")
+PopupMenu/sounds/item_activated_disabled_sound = ExtResource("6_error_1")
+PopupMenu/sounds/item_activated_sound = ExtResource("3_click_1")
+PopupMenu/sounds/item_hovered_sound = ExtResource("7_hover_1")
+PurchaseButton/base_type = &"Button"
+PurchaseButton/sounds/pressed_sound = ExtResource("10_purchase_1")
+SilentButton/base_type = &"Button"
+SilentButton/sounds/focus_sound = SubResource("Silence")
+SilentButton/sounds/hover_sound = SubResource("Silence")
+SilentButton/sounds/pressed_disabled_sound = SubResource("Silence")
+SilentButton/sounds/pressed_sound = SubResource("Silence")
+Slider/sounds/drag_ended_sound = ExtResource("11_slider_1")
+Slider/sounds/drag_started_sound = ExtResource("11_slider_1")
+Slider/sounds/focus_sound = ExtResource("7_hover_1")
+Slider/sounds/value_changed_sound = ExtResource("11_slider_1")
+SpinBox/sounds/focus_sound = ExtResource("7_hover_1")
+SpinBox/sounds/pressed_disabled_sound = ExtResource("6_error_1")
+SpinBox/sounds/pressed_sound = ExtResource("11_slider_1")
+TabBar/sounds/drag_ended_sound = ExtResource("12_toggle_off_1")
+TabBar/sounds/drag_started_sound = ExtResource("13_toggle_on_1")
+TabBar/sounds/focus_sound = ExtResource("7_hover_1")
+TabBar/sounds/hover_sound = ExtResource("7_hover_1")
+TabBar/sounds/pressed_disabled_sound = ExtResource("6_error_1")
+TabBar/sounds/pressed_sound = ExtResource("3_click_1")
+TextEdit/sounds/caret_moved_sound = ExtResource("11_slider_1")
+TextEdit/sounds/focus_sound = ExtResource("7_hover_1")
+TextEdit/sounds/text_change_rejected_sound = ExtResource("6_error_1")
+TextEdit/sounds/text_changed_sound = ExtResource("11_slider_1")
+Tree/sounds/focus_sound = ExtResource("7_hover_1")
+Tree/sounds/item_hovered_sound = ExtResource("7_hover_1")
+Tree/sounds/item_selected_sound = ExtResource("3_click_1")
